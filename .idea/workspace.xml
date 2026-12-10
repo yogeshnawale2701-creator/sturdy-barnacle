@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="9dc68d32-bef6-418d-b285-0e05d3c8801d" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="recordSystemfunuctions" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "yogeshnawale2701-creator"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/yogeshnawale2701-creator/sturdy-barnacle.git",
+    "accountId": "a09f64f8-28b8-463b-9fc7-aafd84d30bc5"
+  }
+}]]></component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="2.1966548958285148E-40" />
+      <entry key="MS500" value="3.083474678808318E-8" />
+      <entry key="S2" value="0.043249206592481354" />
+      <entry key="S5" value="0.7497309874937896" />
+      <entry key="S10" value="2.111916404335252" />
+      <entry key="S30" value="9.185235638833946" />
+      <entry key="S60" value="28.964900016979815" />
+      <entry key="M2" value="66.48593916529589" />
+      <entry key="M5" value="117.48945532459686" />
+      <entry key="M10" value="143.47238386667263" />
+      <entry key="M15" value="153.5096094592987" />
+      <entry key="M30" value="164.3305276906924" />
+      <entry key="H1" value="170.05492537206229" />
+      <entry key="H2" value="172.9993246370329" />
+      <entry key="H4" value="174.49255734960371" />
+      <entry key="D1" value="175.74776671647493" />
+      <entry key="W1" value="175.96394228011084" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000199673167642" />
+      <entry key="S2" value="1.0668466929934273" />
+      <entry key="S5" value="1.3388820168316784" />
+      <entry key="S10" value="1.5857551650174655" />
+      <entry key="S30" value="2.040868174445504" />
+      <entry key="S60" value="2.629811887448099" />
+      <entry key="M2" value="3.3872939820384" />
+      <entry key="M5" value="4.20133261099074" />
+      <entry key="M10" value="4.568974914815106" />
+      <entry key="M15" value="4.705066402702203" />
+      <entry key="M30" value="4.848596068580003" />
+      <entry key="H1" value="4.923285484519373" />
+      <entry key="H2" value="4.961385980092895" />
+      <entry key="H4" value="4.980628340573121" />
+      <entry key="D1" value="4.996762371774798" />
+      <entry key="W1" value="4.999537260311902" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="5.969923230918302E-4" />
+      <entry key="MS500" value="0.22656572940349298" />
+      <entry key="S2" value="0.7544078371601806" />
+      <entry key="S5" value="1.8250178928276062" />
+      <entry key="S10" value="3.50480649408068" />
+      <entry key="S30" value="11.130600906844178" />
+      <entry key="S60" value="31.530876958696833" />
+      <entry key="M2" value="69.8307098343175" />
+      <entry key="M5" value="121.66898096647984" />
+      <entry key="M10" value="148.02933178853365" />
+      <entry key="M15" value="158.20637644839775" />
+      <entry key="M30" value="169.17482444277798" />
+      <entry key="H1" value="174.97602202653977" />
+      <entry key="H2" value="177.95960617869204" />
+      <entry key="H4" value="179.47263093569552" />
+      <entry key="D1" value="180.74443627452473" />
+      <entry key="W1" value="180.9634662726008" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 8,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3NEtrEQnTt9gM5S9UKt0WofbGrL" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Main.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.selected.package.jshint": "",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Libraries",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "settings.editor.selected.configurable": "advanced.settings"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-2df11533d9fe-intellij.indexing.shared.core-IU-262.11879.100" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.11879.100" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="9dc68d32-bef6-418d-b285-0e05d3c8801d" name="Changes" comment="" />
+      <created>1796824250700</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796824250700</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
